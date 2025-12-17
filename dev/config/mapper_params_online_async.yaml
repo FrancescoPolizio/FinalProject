@@ -1,0 +1,28 @@
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: true
+    # Configurazione Frame
+    odom_frame: odom
+    map_frame: map
+    base_frame: base_footprint  
+    scan_topic: /scan           
+
+    scan_subscriber_qos_reliability: "reliable"
+    scan_queue_size: 50
+
+    # Configurazione Algoritmo
+    mode: localization
+    debug_logging: false
+    throttle_scans: 1
+    transform_publish_period: 0.02
+    map_update_interval: 5.0
+    resolution: 0.05
+    max_laser_range: 20.0 
+    minimum_time_interval: 0.5
+    transform_timeout: 1.5
+    tf_buffer_duration: 60.0
+    stack_size_to_use: 40000000
+    enable_interactive_mode: true
+    minimum_travel_distance: 0.1
+    minimum_travel_heading: 0.1
+    max_queue_size: 5

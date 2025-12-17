@@ -1,0 +1,40 @@
+controller_names:
+  - scaled_joint_trajectory_controller
+  - joint_trajectory_controller
+  - gripper_controller
+
+scaled_joint_trajectory_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: false
+  joints:
+    # --- PREFISSO AGGIUNTO QUI ---
+    - arm_shoulder_pan_joint
+    - arm_shoulder_lift_joint
+    - arm_elbow_joint
+    - arm_wrist_1_joint
+    - arm_wrist_2_joint
+    - arm_wrist_3_joint
+    # -----------------------------
+
+joint_trajectory_controller:
+  action_ns: follow_joint_trajectory
+  type: FollowJointTrajectory
+  default: true
+  joints:
+    # --- PREFISSO AGGIUNTO QUI ---
+    - arm_shoulder_pan_joint
+    - arm_shoulder_lift_joint
+    - arm_elbow_joint
+    - arm_wrist_1_joint
+    - arm_wrist_2_joint
+    - arm_wrist_3_joint
+    # -----------------------------
+
+gripper_controller:
+  type: GripperCommand
+  default: true
+  action_ns: gripper_cmd
+  joints:
+    # QUESTO RIMANE INVARIATO
+    - robotiq_85_left_knuckle_joint
